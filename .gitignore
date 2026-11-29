@@ -1,0 +1,12 @@
+.env
+*.env
+*key*
+*token*
+*secret*
+credentials.json
+node_modules/
+*.mp4
+*.mp3
+*.wav
+*.pcm
+.DS_Store
